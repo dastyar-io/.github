@@ -16,7 +16,7 @@ Dastyar is an AI productivity browser extension, built by a small team in Tehran
 
 | Project | What it is |
 | --- | --- |
-| [**dastkhat-font**](https://github.com/dastyar-io/dastkhat-font) | Dastkhat, a free Persian font family forked from Vazirmatn. Square dots by default, with diamond and bar dot variants. Licensed under SIL OFL 1.1. |
+| [**dastkhat-font**](https://github.com/dastyar-io/dastkhat-font) | **Dastkhat**, a free Persian and Latin font for user interfaces, with geometric dots. 9 weights plus a variable version, several dot styles (square, diamond, bar, round), Mono for code, Arabic, Persian-digit and Persian-only builds, and custom toman and rial symbols. Built on Vazirmatn, licensed under SIL OFL 1.1. |
 | [**dastkhat-browser-extension**](https://github.com/dastyar-io/dastkhat-browser-extension) | A browser extension that brings Dastkhat to Persian readers on any website. |
 
 ## Get involved
