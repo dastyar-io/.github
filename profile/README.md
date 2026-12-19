@@ -9,27 +9,49 @@
   <a href="https://dastyar.io">Dastyar</a> ·
   <a href="https://hooshang.ai">Hooshang</a> ·
   <a href="https://github.com/dastyar-io/dastkhat-font">Dastkhat font</a> ·
+  <a href="https://github.com/dastyar-io/Dastkhat-Writing-Skill">Dastkhat writing skill</a> ·
   <a href="mailto:info@dastyar.io">Email</a> ·
   <a href="https://x.com/dastyar_io">X</a>
 </p>
 
 ---
 
-## What we build
-
 We are a small team in Tehran building everyday tools for Persian speakers.
+
+## New: Dastkhat Writing Skill
+
+<a href="https://github.com/dastyar-io/Dastkhat-Writing-Skill"><img src="https://raw.githubusercontent.com/dastyar-io/Dastkhat-Writing-Skill/main/docs/cover.png" alt="Dastkhat Writing Skill" width="100%"></a>
+
+**Correct, human-sounding Persian for any AI.** Dastkhat is a free, open skill
+for Claude, ChatGPT, Cursor, Codex and other agents. It stops AI from writing
+bureaucratic filler, fixes half-spaces, digits and Arabic letters, spells by
+the Persian Academy's rules, and builds right-to-left Word, PDF and PowerPoint
+files that open correctly.
+
+- **Three styles:** خودمونی (casual, the default), معمولی (standard) and رسمی (formal).
+- **Plain documentation:** clear docs, UI strings and error messages in neutral Persian.
+- **Works anywhere:** a Claude skill, a Claude Code plugin, or one file you upload to any chatbot.
+
+```bash
+git clone https://github.com/dastyar-io/Dastkhat-Writing-Skill ~/.claude/skills/dastkhat-writing
+```
+
+## What we build
 
 | Product | What it does |
 | --- | --- |
 | [**Dastyar**](https://dastyar.io) | A toolbox that replaces your browser's new tab: widgets and shelves for your daily apps, to-do list, calendar, weather, prayer times, bookmarks and AI-summarized news. On Chrome, Edge and Firefox, plus a mobile app and an optional Dastyar Plus plan. More than 100,000 users on the Chrome Web Store, rated 4.7 out of 5. |
 | [**Hooshang**](https://hooshang.ai) | A Persian AI assistant. Chat, write, summarize files, and create images, video and music. Mind maps and coding help included. It opens from Iran without a VPN and is free to start. |
 
-Dastyar and Hooshang are closed-source products. Everything on this page's open-source list is free to use and improve.
+Dastyar and Hooshang are closed-source products. Everything in the open-source list below is free to use and improve.
 
-## Open source
+## Open source: the Dastkhat family
+
+Dastkhat (دستخط, "handwriting") is our open-source work for Persian on screen: a font for how Persian looks, and a skill for how it reads.
 
 | Project | What it is |
 | --- | --- |
+| [**Dastkhat-Writing-Skill**](https://github.com/dastyar-io/Dastkhat-Writing-Skill) | A writing skill that makes any AI write natural, correctly spelled Persian and correct RTL documents. Three styles, Academy spelling rules, docs mode, and stdlib-only cleanup and lint scripts. MIT. |
 | [**dastkhat-font**](https://github.com/dastyar-io/dastkhat-font) | **Dastkhat**, a free Persian and Latin font for user interfaces, with geometric dots. 9 weights plus a variable version, several dot styles (square, diamond, bar, round), Mono for code, Arabic, Persian-digit and Persian-only builds, and custom toman and rial symbols. Built on Vazirmatn, licensed under SIL OFL 1.1. |
 | [**dastkhat-browser-extension**](https://github.com/dastyar-io/dastkhat-browser-extension) | A browser extension that brings Dastkhat to Persian readers on any website. |
 
@@ -39,8 +61,9 @@ Dastyar stores your bookmarks, notes and settings locally in your browser. Read 
 
 ## Get involved
 
-- Use Dastkhat in your project and tell us how it looks.
-- Open an issue for a missing glyph, a spacing problem, or a feature idea.
+- Install the writing skill and send us an output it got wrong.
+- Use the Dastkhat font in your project and tell us how it looks.
+- Open an issue for a missing glyph, a spelling rule, or a feature idea.
 - Pull requests are welcome.
 
 ## Contact
