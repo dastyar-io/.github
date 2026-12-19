@@ -9,7 +9,7 @@
   <a href="https://dastyar.io">Dastyar</a> ·
   <a href="https://hooshang.ai">Hooshang</a> ·
   <a href="https://github.com/dastyar-io/dastkhat-font">Dastkhat font</a> ·
-  <a href="https://github.com/dastyar-io/Dastkhat-Writing-Skill">Dastkhat writing skill</a> ·
+  <a href="https://github.com/dastyar-io/Dastkhat-Writing-Skill">Dastkhat writing skill (قدرت نوشتن فارسی)</a> ·
   <a href="mailto:info@dastyar.io">Email</a> ·
   <a href="https://x.com/dastyar_io">X</a>
 </p>
@@ -18,7 +18,7 @@
 
 We are a small team in Tehran building everyday tools for Persian speakers.
 
-## New: Dastkhat Writing Skill
+## New: Dastkhat Writing Skill · قدرت نوشتن فارسی
 
 <a href="https://github.com/dastyar-io/Dastkhat-Writing-Skill"><img src="https://raw.githubusercontent.com/dastyar-io/Dastkhat-Writing-Skill/main/docs/cover.png" alt="Dastkhat Writing Skill" width="100%"></a>
 
@@ -51,7 +51,7 @@ Dastkhat (دستخط, "handwriting") is our open-source work for Persian on scre
 
 | Project | What it is |
 | --- | --- |
-| [**Dastkhat-Writing-Skill**](https://github.com/dastyar-io/Dastkhat-Writing-Skill) | A writing skill that makes any AI write natural, correctly spelled Persian and correct RTL documents. Three styles, Academy spelling rules, docs mode, and stdlib-only cleanup and lint scripts. MIT. |
+| [**Dastkhat-Writing-Skill**](https://github.com/dastyar-io/Dastkhat-Writing-Skill) | **قدرت نوشتن فارسی**. A writing skill that makes any AI write natural, correctly spelled Persian and correct RTL documents. Three styles, Academy spelling rules, docs mode, and stdlib-only cleanup and lint scripts. MIT. |
 | [**dastkhat-font**](https://github.com/dastyar-io/dastkhat-font) | **Dastkhat**, a free Persian and Latin font for user interfaces, with geometric dots. 9 weights plus a variable version, several dot styles (square, diamond, bar, round), Mono for code, Arabic, Persian-digit and Persian-only builds, and custom toman and rial symbols. Built on Vazirmatn, licensed under SIL OFL 1.1. |
 | [**dastkhat-browser-extension**](https://github.com/dastyar-io/dastkhat-browser-extension) | A browser extension that brings Dastkhat to Persian readers on any website. |
 
