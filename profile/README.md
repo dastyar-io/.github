@@ -18,7 +18,12 @@
 
 We are a small team in Tehran building everyday tools for Persian speakers.
 
-## New: Dastkhat Writing Skill · قدرت نوشتن فارسی
+## New
+
+- **[Bagoosh ASR](https://github.com/dastyar-io/Bagoosh-asr)**: fast Persian and English speech to text that runs on your own device. 33-36 MB per language, no cloud. GPL-3.0.
+- **[KhoshKhat (خوشخط)](https://github.com/dastyar-io/khoshkhat-open-font)**: a free Persian and Latin font with 7 weights and 6 dot shapes, a modified version of Google Sans. SIL OFL 1.1.
+
+## Dastkhat Writing Skill · قدرت نوشتن فارسی
 
 <a href="https://github.com/dastyar-io/Dastkhat-Writing-Skill"><img src="https://raw.githubusercontent.com/dastyar-io/Dastkhat-Writing-Skill/main/docs/cover.png" alt="Dastkhat Writing Skill" width="100%"></a>
 
@@ -45,12 +50,14 @@ git clone https://github.com/dastyar-io/Dastkhat-Writing-Skill ~/.claude/skills/
 
 Dastyar and Hooshang are closed-source products. Everything in the open-source list below is free to use and improve.
 
-## Open source: the Dastkhat family
+## Open source
 
-Dastkhat (دستخط, "handwriting") is our open-source work for Persian on screen: a font for how Persian looks, and a skill for how it reads.
+Our open-source work for Persian: fonts, a writing skill and speech to text.
 
 | Project | What it is |
 | --- | --- |
+| [**Bagoosh-asr**](https://github.com/dastyar-io/Bagoosh-asr) | **Bagoosh ASR**, on-device Persian and English speech to text with small models and no dependencies. GPL-3.0. |
+| [**khoshkhat-open-font**](https://github.com/dastyar-io/khoshkhat-open-font) | **KhoshKhat**, a Persian and Latin font with 7 weights and 6 dot shapes, modified from Google Sans. SIL OFL 1.1. |
 | [**Dastkhat-Writing-Skill**](https://github.com/dastyar-io/Dastkhat-Writing-Skill) | **قدرت نوشتن فارسی**. A writing skill that makes any AI write natural, correctly spelled Persian and correct RTL documents. Three styles, Academy spelling rules, docs mode, and stdlib-only cleanup and lint scripts. MIT. |
 | [**dastkhat-font**](https://github.com/dastyar-io/dastkhat-font) | **Dastkhat**, a free Persian and Latin font for user interfaces, with geometric dots. 9 weights plus a variable version, several dot styles (square, diamond, bar, round), Mono for code, Arabic, Persian-digit and Persian-only builds, and custom toman and rial symbols. Built on Vazirmatn, licensed under SIL OFL 1.1. |
 | [**dastkhat-browser-extension**](https://github.com/dastyar-io/dastkhat-browser-extension) | A browser extension that brings Dastkhat to Persian readers on any website. |
